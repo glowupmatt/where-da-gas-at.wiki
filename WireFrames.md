@@ -40,12 +40,12 @@
 
 <img width="382" alt="Screenshot 2025-01-05 at 5 41 39 PM" src="https://github.com/user-attachments/assets/f84b695b-dd0b-4bbe-a776-e070dfd3e542" />
 
-# 5.Save Station
+# 5.Save Station - User’s Saved Stations Overview
  * Purpose: Provide users with an overview of their saved stations, allowing them to manage their selections.
- * Elements:
-     * List of saved stations for the current user
-     * Link to view detailed information about each saved station
-     * Option to delete a saved station 
+ * Key Features:
+     * **List of Saved Stations:** A list of stations the user has saved, displayed in a clear, easy-to-read format.
+     * **Link to Detailed Information:** Each station listed should have a clickable button (e.g., "View Details") that allows the user to see more in-depth information about the station, such as its reviews, location, pricing, etc.
+   * **Delete Option:** Next to each saved station, provide a button (e.g., "Delete") that lets the user remove the station from their saved list. The deletion should ideally trigger a confirmation prompt to avoid accidental deletion.
 
 <img width="561" alt="Screenshot 2025-01-05 at 5 54 13 PM" src="https://github.com/user-attachments/assets/e4a25c6a-96bd-49f2-b112-c37a6304fe85" />
 
