@@ -49,20 +49,19 @@
 
 <img width="561" alt="Screenshot 2025-01-05 at 5 54 13 PM" src="https://github.com/user-attachments/assets/e4a25c6a-96bd-49f2-b112-c37a6304fe85" />
 
-# 6.Save current user's history of review on different stations
- * Purpose: Provide users with an overview of their saved review on different stations, allowing them to manage their selections.
- * Elements:
-     * List of saved review for the current user
-     * Edit/Delete Options for saved review
+# 6.Saved User Reviews - Overview of Reviews on Stations
+ * Purpose: This page allows users to view and manage their saved reviews for different stations. Users can edit or delete any review they’ve previously posted, offering full control over their feedback.
+ * Key Features:
+   * ** List of Saved Reviews:** A list of all the reviews the user has written for stations, possibly including the station name, rating, and a short snippet of the review text.
+   * ** Edit/Delete Options:** Each review should have an edit option (e.g., "Edit Review") that allows the user to modify their review, and a delete option (e.g., "Delete Review") to remove it entirely.
    
-
 <img width="749" alt="Screenshot 2025-01-05 at 6 08 53 PM" src="https://github.com/user-attachments/assets/926062e3-ef18-456e-a5bf-2a030b595e5b" />
 
-# 7.Detail Page on a selected stations
- * Purpose: Provide users with an overview of their selected station and leave review, and price change for their selected station.
- * Elements:
-     * List of review of different user comment on the selected station
-     * Edit/Delete Options for review
+# 7.Detailed Station Page
+ * Purpose: This page provides an in-depth view of a selected station, including user reviews, price information, and the ability for users to leave or modify reviews. It’s an all-in-one page for detailed station management and feedback.
+ * Key Features:
+     * Display all reviews left by users for the selected station. This could include the reviewer’s name, rating, and comment.
+     * Each review could have buttons like "Edit" and "Delete" so that users can manage their contributions. It's essential that users can make changes to their reviews or remove them entirely.
      * Edit/Delete Options for price
    
 <img width="1345" alt="Screenshot 2025-01-05 at 6 13 34 PM" src="https://github.com/user-attachments/assets/494c860e-f168-4c3f-ab12-dd5c3605b3c4" />
