@@ -31,6 +31,17 @@
 
 <img width="1699" alt="Screenshot 2025-01-05 at 5 05 03 PM" src="https://github.com/user-attachments/assets/161094db-2288-4ce9-9aa6-ebe5a92588cb" />
 
+# 4.Display Station Icon based on the user's location 
+ * Purpose: Users can view comprehensive information about the selected station, including its direction relative to the user's current location.
+ * Elements:
+     * View More if user want to see more detailed information about the selected staion
+
+
+<img width="382" alt="Screenshot 2025-01-05 at 5 41 39 PM" src="https://github.com/user-attachments/assets/f84b695b-dd0b-4bbe-a776-e070dfd3e542" />
+
+
+
+
 
 
 
