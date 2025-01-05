@@ -58,6 +58,19 @@
 
 <img width="749" alt="Screenshot 2025-01-05 at 6 08 53 PM" src="https://github.com/user-attachments/assets/926062e3-ef18-456e-a5bf-2a030b595e5b" />
 
+# 7.Detail Page on a selected stations
+ * Purpose: Provide users with an overview of their selected station and leave review, and price change for their selected station.
+ * Elements:
+     * List of review of different user comment on the selected station
+     * Edit/Delete Options for review
+     * Edit/Delete Options for price
+   
+<img width="1345" alt="Screenshot 2025-01-05 at 6 13 34 PM" src="https://github.com/user-attachments/assets/494c860e-f168-4c3f-ab12-dd5c3605b3c4" />
+
+<img width="1759" alt="Screenshot 2025-01-05 at 6 13 50 PM" src="https://github.com/user-attachments/assets/63676940-2de8-4ccf-a27f-e270e5efea6c" />
+
+
+
 
 
 
