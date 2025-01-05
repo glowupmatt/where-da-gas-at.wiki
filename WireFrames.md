@@ -22,4 +22,15 @@
 
 <img width="459" alt="Screenshot 2025-01-05 at 5 28 52 PM" src="https://github.com/user-attachments/assets/3fbb3068-57d1-4ac5-a22e-76dc5bf79417" />
 
+# 3. Home Page 
+ * Purpose: Overview of key features like nearby station, filter station near the user
+ * Elements:
+     * Navigation Bar
+     * List of Nearby Stations
+     * Center you location
+
+<img width="1699" alt="Screenshot 2025-01-05 at 5 05 03 PM" src="https://github.com/user-attachments/assets/161094db-2288-4ce9-9aa6-ebe5a92588cb" />
+
+
+
 
