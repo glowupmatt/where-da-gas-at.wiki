@@ -34,7 +34,8 @@
 # 4.Display Station Icon based on the user's location.
  * Purpose: Users can view comprehensive information about the selected station, including its direction relative to the user's current location.
  * Elements:
-     * View More if user want to see more detailed information about the selected station
+     * Link to view detailed information about each saved station
+     * Option to save or bookmark the station if the user prefers to keep it for future reference
 
 
 <img width="382" alt="Screenshot 2025-01-05 at 5 41 39 PM" src="https://github.com/user-attachments/assets/f84b695b-dd0b-4bbe-a776-e070dfd3e542" />
@@ -48,6 +49,14 @@
 
 <img width="561" alt="Screenshot 2025-01-05 at 5 54 13 PM" src="https://github.com/user-attachments/assets/e4a25c6a-96bd-49f2-b112-c37a6304fe85" />
 
+# 5.Save current user's history of review on different stations
+ * Purpose: Provide users with an overview of their saved review on different stations, allowing them to manage their selections.
+ * Elements:
+     * List of saved review for the current user
+     * Edit/Delete Options for saved review
+   
+
+<img width="749" alt="Screenshot 2025-01-05 at 6 08 53 PM" src="https://github.com/user-attachments/assets/926062e3-ef18-456e-a5bf-2a030b595e5b" />
 
 
 
