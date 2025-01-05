@@ -49,7 +49,7 @@
 
 <img width="561" alt="Screenshot 2025-01-05 at 5 54 13 PM" src="https://github.com/user-attachments/assets/e4a25c6a-96bd-49f2-b112-c37a6304fe85" />
 
-# 5.Save current user's history of review on different stations
+# 6.Save current user's history of review on different stations
  * Purpose: Provide users with an overview of their saved review on different stations, allowing them to manage their selections.
  * Elements:
      * List of saved review for the current user
