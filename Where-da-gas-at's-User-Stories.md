@@ -6,22 +6,22 @@
          * I want to able to enter my email, name, nickname, and password
          * I want to able to successfully register an account and access the site's functionality when I am logged into my account.
 ### Log In(Read/Update)
-   * As a user, I want to able to login for the website with the login form.
+   * As a user, I want to able to login to the website with the login form.
      * When I am in the sign up page:
          * I want to able to enter my email, and password
-         * I want to able to success to register account and access the site's functionality.
+         * I want to able to successfully register an account and access the site's functionality.
 
 ### Demo User(Read)
-   * As an unregistered and unauthorized user, I want to able to login for the website as register and authorized user
-     * When I am login as Demo User
-         * I want to able access the functionality of the website and see what is the key features of the website
-         * I am able to view overall key features of the website without providing the credential for the website
+   * As an unregistered and unauthorized user, I want to able to login to the website and register as an authorized user
+     * When I login as Demo User
+         * I want to be able access the functionality of the website and see what are the key features of the website
+         * I am able to view overall key features of the website without providing credentials for the website
 
 ### Log Out(Update/Delete)
-   * As an user, I want to able to logout for the website 
-     * When I am logout the website
-         * I will no longer able to access the functionality of the website and cannot access any content for user
-         * I am ensure my information remain secure without unregistered and unauthorized user access the information on the website
+   * As a user, I want to be able to logout for the website 
+     * When I logout of the website
+         * I will no longer able to access the functionality of the website and cannot access any content strictly for users
+         * I ensure my information remains secure without unregistered and unauthorized users accessing the information on the website
 
 # SavedStation
 
