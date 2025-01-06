@@ -7,7 +7,7 @@
          * I want to able to success to register account and access the site's functionality when I am login my account.
 ## Log In(Read/Update)
    * As an registered and authorized user, I want to able to login for the website with login form.
-   * When I am in the sign up page:
+     * When I am in the sign up page:
          * I want to able to enter my email, and password
          * I want to able to success to register account and access the site's functionality.
 
