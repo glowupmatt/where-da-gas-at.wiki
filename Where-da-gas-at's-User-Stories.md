@@ -1,6 +1,6 @@
 # Users
 
-###  Sign Up(Create Account(POST))
+##  Sign Up(Create Account(POST))
   * As an unregistered and unauthorized user, I want to be able to sign up for the website with the sign up form.
      * When I am in the sign up page:
          * I want to able to enter my email, name, nickname, and password
