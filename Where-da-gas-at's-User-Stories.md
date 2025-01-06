@@ -35,17 +35,17 @@
    * As a user, I want to delete any station from the list of stations that I have saved.
 
 # SavedReview 
-### List of Review (Read)
-   * As an user, I want to able see list of review from different stations that I have saved.
+### List of Reviews (Read)
+   * As a user, I want to see the list of reviews from different stations that I have reviewed.
 
-### List of Stations (Create)
-   * As an user, I want to able to create any comment 
+### List of Reviews (Create)
+   * As a user, I want to create a comment on any station.
 
-### Edit Review (Edit)
-   I want to be able to edit any comment I have previously saved, so that I can make corrections or updates to my thoughts after posting.
+### List of Reviews (Edit)
+   * I want to edit any comment I have previously saved, so that I can make corrections or updates to my thoughts after posting.
 
-### List of Stations (Delete)
-   * As an user, I want to able see delete any station from list of stations that I have saved and any comments that I am no longer need it.
+### List of Reviews (Delete)
+   * As a user, I want to delete any review from the list of stations that I have reviewed and any comments that I no longer need.
 
 # Price
 
