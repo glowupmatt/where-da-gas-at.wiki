@@ -24,17 +24,15 @@
          * I am ensure my information remain secure without unregistered and unauthorized user access the information on the website
 
 # SavedStation
+
+### List of Stations (Create)
+   * As a user, I want to able add station to list of stations that I have saved.
+
 ### List of Stations (Read)
-   * As an user, I want to able see list of stations that I have saved.
-
-### List of Stations (Update)
-   * As an user, I want to able see list of stations that I have saved.
-
-### List of Stations (Edit)
-   * As an user, I want to able see list of stations that I have saved.
+   * As a user, I want to able see list of stations that I have saved.
 
 ### List of Stations (Delete)
-   * As an user, I want to able see delete any station from list of stations that I have saved.
+   * As a user, I want to able see delete any station from list of stations that I have saved.
 
 # SavedReview 
 ### List of Review (Read)
