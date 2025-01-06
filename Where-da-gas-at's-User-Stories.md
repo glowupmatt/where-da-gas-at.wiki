@@ -13,7 +13,7 @@
 
 ## Demo User(Read/Update)
    * As an unregistered and unauthorized user, I want to able to login for the website as register and authorized user
-   * When I am login as Demo User
+     * When I am login as Demo User
          * I want to able access the functionality of the website and see what is the key features of the website
          * I am able to view overall key features of the website without providing the credential for the website
 
