@@ -5,19 +5,19 @@
      * When I am in the sign up page:
          * I want to able to enter my email, name, nickname, and password
          * I want to able to successfully register an account and access the site's functionality when I am logged into my account.
-### Log In(Read/Update)
+## Log In(Read/Update)
    * As a user, I want to able to login to the website with the login form.
      * When I am in the sign up page:
          * I want to able to enter my email, and password
          * I want to able to successfully register an account and access the site's functionality.
 
-### Demo User(Read)
+## Demo User(Read)
    * As an unregistered and unauthorized user, I want to able to login to the website and register as an authorized user
      * When I login as Demo User
          * I want to be able access the functionality of the website and see what are the key features of the website
          * I am able to view overall key features of the website without providing credentials for the website
 
-### Log Out(Update/Delete)
+## Log Out(Update/Delete)
    * As a user, I want to be able to logout for the website 
      * When I logout of the website
          * I will no longer able to access the functionality of the website and cannot access any content strictly for users
@@ -25,40 +25,40 @@
 
 # SavedStation
 
-### List of Stations (Create)
+## List of Stations (Create)
    * As a user, I want to add stations to the list of stations that I have saved.
 
-### List of Stations (Read)
+## List of Stations (Read)
    * As a user, I want see the list of stations that I have saved.
 
-### List of Stations (Delete)
+## List of Stations (Delete)
    * As a user, I want to delete any station from the list of stations that I have saved.
 
 # SavedReview 
-### List of Reviews (Read)
+## List of Reviews (Read)
    * As a user, I want to see the list of reviews from different stations that I have reviewed.
 
-### List of Reviews (Create)
+## List of Reviews (Create)
    * As a user, I want to create a comment on any station.
 
-### List of Reviews (Edit)
+## List of Reviews (Edit)
    * I want to edit any comment I have previously saved, so that I can make corrections or updates to my thoughts after posting.
 
-### List of Reviews (Delete)
+## List of Reviews (Delete)
    * As a user, I want to delete any review from the list of stations that I have reviewed and any comments that I no longer need.
 
 # Price
 
-### List of Prices (Read)
+## List of Prices (Read)
    * As a user, I want to read the list of prices from different stations.
 
-### List of Prices (Create)
+## List of Prices (Create)
    * As a user, I want to create a price on fuel at a station. 
 
-### List of Prices (Edit)
+## List of Prices (Edit)
    * I want to be able to edit any price I have previously saved, so that I can make corrections or updates price after posting.
 
-### List of Stations (Delete)
+## List of Stations (Delete)
    * As a user, I want to delete any price from the website that I posted. 
 
 
