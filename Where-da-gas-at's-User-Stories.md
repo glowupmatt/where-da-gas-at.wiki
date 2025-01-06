@@ -49,17 +49,17 @@
 
 # Price
 
-### List of Price (Read)
-   * As an user, I want to able see list of price from different stations.
+### List of Prices (Read)
+   * As a user, I want to read the list of prices from different stations.
 
-### List of Stations (Create)
-   * As an user, I want to able to create any comment on the price is changing 
+### List of Prices (Create)
+   * As a user, I want to create a price on fuel at a station. 
 
-### Edit Review (Edit)
-   I want to be able to edit any price I have previously saved, so that I can make corrections or updates price after posting.
+### List of Prices (Edit)
+   * I want to be able to edit any price I have previously saved, so that I can make corrections or updates price after posting.
 
 ### List of Stations (Delete)
-   * As an user, I want to able see delete any price from website that I post the price. 
+   * As a user, I want to delete any price from the website that I posted. 
 
 
 
