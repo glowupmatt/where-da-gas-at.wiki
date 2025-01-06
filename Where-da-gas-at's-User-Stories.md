@@ -11,7 +11,7 @@
          * I want to able to enter my email, and password
          * I want to able to success to register account and access the site's functionality.
 
-## Demo User(Read/Update)
+## Demo User(Read)
    * As an unregistered and unauthorized user, I want to able to login for the website as register and authorized user
      * When I am login as Demo User
          * I want to able access the functionality of the website and see what is the key features of the website
