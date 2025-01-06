@@ -26,13 +26,13 @@
 # SavedStation
 
 ### List of Stations (Create)
-   * As a user, I want to able add station to list of stations that I have saved.
+   * As a user, I want to add stations to the list of stations that I have saved.
 
 ### List of Stations (Read)
-   * As a user, I want to able see list of stations that I have saved.
+   * As a user, I want see the list of stations that I have saved.
 
 ### List of Stations (Delete)
-   * As a user, I want to able see delete any station from list of stations that I have saved.
+   * As a user, I want to delete any station from the list of stations that I have saved.
 
 # SavedReview 
 ### List of Review (Read)
